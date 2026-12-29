@@ -62,30 +62,32 @@ const orbs = document.querySelectorAll('.glow-orb');
 let invLast = 0;
 
 function invTick(now) {
-  if (now - invLast < 90) {
-    requestAnimationFrame(invTick);
-    return;
-  }
-  invLast = now;
+  if (now - invLast >= 90) {
+    invLast = now;
 
-  const orbData = [];
-  for (const orb of orbs) {
-    const r = orb.getBoundingClientRect();
-    orbData.push([r.left + r.width / 2, r.top + r.height / 2, r.width / 2]);
-  }
+    const orbRects = [];
+    for (const orb of orbs) {
+      const r = orb.getBoundingClientRect();
+      orbRects.push([r.left + r.width / 2, r.top + r.height / 2, r.width / 2]);
+    }
 
-  const invData = [];
-  for (const el of invertibles) {
-    const e = el.getBoundingClientRect();
-    invData.push([el, e.left + e.width / 2, e.top + e.height / 2]);
-  }
+    const invRects = [];
+    for (const el of invertibles) {
+      const r = el.getBoundingClientRect();
+      invRects.push([el, r.left + r.width / 2, r.top + r.height / 2]);
+    }
 
-  for (const [cx, cy, rad] of orbData) {
-    for (const [el, ex, ey] of invData) {
-      el.classList.toggle('inverted', Math.hypot(cx - ex, cy - ey) < rad);
+    for (const [el, ex, ey] of invRects) {
+      let inside = false;
+      for (const [cx, cy, rad] of orbRects) {
+        if (Math.hypot(cx - ex, cy - ey) < rad) {
+          inside = true;
+          break;
+        }
+      }
+      el.classList.toggle('inverted', inside);
     }
   }
-
   requestAnimationFrame(invTick);
 }
 requestAnimationFrame(invTick);
