@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>byteduck</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="antialiased">
+
+<div class="film-grain"></div>
+<div id="dot"></div>
+
+<div id="loader">
+<div class="mono text-[10px] tracking-[0.5em] text-neutral-500 uppercase">byteduck ~ loading</div>
+<div class="bar" id="loader-bar"></div>
+</div>
+
+<nav id="navbar" class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-12 py-5 opacity-0">
+<div class="mono text-[11px] tracking-[0.3em] uppercase">byteduck<span id="devTrigger" class="text-neutral-600 dev-trigger">.dev</span></div>
+<div class="hidden md:flex gap-8 mono text-[10px] tracking-[0.25em] uppercase text-neutral-500">
+<a href="#about" class="hover:text-white transition-colors">About</a>
+<a href="#stack" class="hover:text-white transition-colors">Capabilities</a>
+<a href="#gallery" class="hover:text-white transition-colors">Visuals</a>
+<a href="#works" class="hover:text-white transition-colors">Work</a>
+<a href="#contact" class="hover:text-white transition-colors">Contact</a>
+</div>
+<div class="mono text-[10px] tracking-[0.2em] text-neutral-500">Available for work</div>
+</nav>
+
+<div class="relative min-h-screen flex flex-col">
+<section class="relative flex-1 pt-28 pb-10 flex flex-col justify-center px-6 md:px-12 overflow-hidden">
+<div class="glow-orb glow-orb-1"></div>
+<div class="glow-orb glow-orb-2"></div>
+<div id="hero" class="max-w-6xl relative z-10 w-full">
+<p class="mono text-[11px] tracking-[0.3em] text-neutral-500 uppercase mb-6 hero-fade invertible" data-invert>Creative developer · Motion designer</p>
+<h1 class="display font-medium leading-[0.92] tracking-[-0.03em] text-[clamp(48px,10.5vw,150px)]">
+<span class="block hero-line invertible motion-blur" data-invert>I build the</span>
+<span class="block hero-line text-neutral-600 invertible motion-blur" data-invert>seam between</span>
+<span class="block hero-line invertible motion-blur" data-invert>code &amp; image.</span>
+</h1>
+</div>
+</section>
+
+<div class="marquee mono text-[11px] tracking-[0.2em] uppercase text-neutral-500 relative z-10">
+<div class="marquee-track">
+<div class="marquee-group">
+<span>Available for work</span><span>✦</span><span>Creative Development</span><span>✦</span><span>3D &amp; Motion</span><span>✦</span><span>Audio-Reactive UI</span><span>✦</span>
+<span>Available for work</span><span>✦</span><span>Creative Development</span><span>✦</span><span>3D &amp; Motion</span><span>✦</span><span>Audio-Reactive UI</span><span>✦</span>
+</div>
+<div class="marquee-group" aria-hidden="true">
+<span>Available for work</span><span>✦</span><span>Creative Development</span><span>✦</span><span>3D &amp; Motion</span><span>✦</span><span>Audio-Reactive UI</span><span>✦</span>
+<span>Available for work</span><span>✦</span><span>Creative Development</span><span>✦</span><span>3D &amp; Motion</span><span>✦</span><span>Audio-Reactive UI</span><span>✦</span>
+</div>
+</div>
+</div>
+</div>
+
+<section id="about" class="relative px-6 md:px-12 py-14 md:py-20 border-t border-[var(--line)] overflow-hidden">
+<div class="glow-orb glow-orb-3"></div>
+<div class="relative z-10 max-w-5xl mx-auto">
+<div class="flex items-baseline justify-between mb-5">
+<span class="mono text-[10px] tracking-[0.25em] text-neutral-500 uppercase invertible" data-invert>About</span>
+<span class="mono text-[10px] tracking-[0.25em] text-neutral-600 uppercase">Profile</span>
+</div>
+<p class="display text-[clamp(20px,2.8vw,34px)] font-normal leading-[1.25] tracking-[-0.02em] about-line invertible motion-blur" data-invert>
+Systems engineer turned creative developer. I ship end-to-end encrypted tools, real-time audio-reactive interfaces and low-level Windows utilities - then direct the motion around them.
+</p>
+</div>
+</section>
+
+<section id="stack" class="relative px-6 md:px-12 py-14 md:py-20 border-t border-[var(--line)]">
+<div class="max-w-6xl mx-auto">
+<div class="flex items-baseline justify-between mb-8">
+<h2 class="display text-2xl md:text-3xl font-medium invertible motion-blur" data-invert>Capabilities</h2>
+<span class="mono text-[10px] tracking-[0.2em] text-neutral-500 uppercase">Toolset</span>
+</div>
+<div class="grid md:grid-cols-2 gap-x-12">
+<div class="cap-row stack-line"><span class="k mono">Languages / Frontend</span><span class="v invertible" data-invert>JavaScript · TypeScript · C++ · HTML · CSS</span></div>
+<div class="cap-row stack-line"><span class="k mono">Creative Dev</span><span class="v invertible" data-invert>GSAP · Three.js · WebGL · Canvas 2D · Web Audio API</span></div>
+<div class="cap-row stack-line"><span class="k mono">Design / Motion</span><span class="v invertible" data-invert>Cinema 4D · After Effects · Blender · Figma</span></div>
+<div class="cap-row stack-line"><span class="k mono">Systems / Low-level</span><span class="v invertible" data-invert>Windows Internals · WinAPI · Process Instrumentation</span></div>
+<div class="cap-row stack-line"><span class="k mono">Cryptography / Security</span><span class="v invertible" data-invert>AES-256-GCM · PBKDF2-SHA256 · Web Crypto · E2E</span></div>
+<div class="cap-row stack-line"><span class="k mono">Infra / Workflow</span><span class="v invertible" data-invert>Cloudflare Workers · GitHub Pages · Network Admin · Git · Vite · Node.js</span></div>
+</div>
+<div class="flex flex-wrap gap-2.5 mt-8">
+<span class="chip">Realtime UI</span><span class="chip">Shaders</span><span class="chip">Audio-Reactive</span>
+<span class="chip">3D</span><span class="chip">Motion</span><span class="chip">Low-level</span><span class="chip">Cryptography</span>
+</div>
+</div>
+</section>
+
+<section id="gallery" class="relative px-6 md:px-12 py-14 md:py-20 border-t border-[var(--line)] overflow-hidden">
+<div class="glow-orb glow-orb-2" style="bottom:auto;top:20%;left:auto;right:8%;"></div>
+<div class="relative z-10 max-w-6xl mx-auto">
+<div class="flex items-baseline justify-between mb-8">
+<h2 class="display text-2xl md:text-3xl font-medium invertible motion-blur" data-invert>Visuals</h2>
+<span class="mono text-[10px] tracking-[0.2em] text-neutral-500 uppercase">04 frames</span>
+</div>
+<div class="gallery-grid">
+<div class="gal-item">
+<div class="gal-media"><img src="assets/1.png" alt=""></div>
+<span class="idx mono">F/01</span>
+<span class="label">Motion Study</span>
+</div>
+<div class="gal-item">
+<div class="gal-media"><img src="assets/2.png" alt=""></div>
+<span class="idx mono">F/02</span>
+<span class="label">3D Render</span>
+</div>
+<div class="gal-item">
+<div class="gal-media"><img src="assets/3.png" alt=""></div>
+<span class="idx mono">F/03</span>
+<span class="label">Interface</span>
+</div>
+<div class="gal-item">
+<div class="gal-media"><img src="assets/4.png" alt=""></div>
+<span class="idx mono">F/04</span>
+<span class="label">Type Specimen</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="works" class="relative px-6 md:px-12 py-14 md:py-20 border-t border-[var(--line)]">
+<div class="max-w-6xl mx-auto">
+<div class="flex items-baseline justify-between mb-8">
+<h2 class="display text-2xl md:text-3xl font-medium invertible motion-blur" data-invert>Selected Work</h2>
+<span class="mono text-[10px] tracking-[0.2em] text-neutral-500 uppercase">2026 - index</span>
+</div>
+<a href="https://github.com/byteduck1337/0" target="_blank" class="work-row">
+<span class="num mono">01</span>
+<span class="title invertible motion-blur" data-invert>/0byte/</span>
+<span class="meta">E2E Messenger · Web Crypto<br><span class="arrow">↗</span></span>
+</a>
+<a href="https://github.com/byteduck1337/kana" target="_blank" class="work-row">
+<span class="num mono">02</span>
+<span class="title invertible motion-blur" data-invert>kana</span>
+<span class="meta">Type · Motion · Web<br><span class="arrow">↗</span></span>
+</a>
+<a href="https://github.com/byteduck1337/NtProcEye" target="_blank" class="work-row">
+<span class="num mono">03</span>
+<span class="title invertible motion-blur" data-invert>NtProcEye</span>
+<span class="meta">C++ · Windows Internals<br><span class="arrow">↗</span></span>
+</a>
+<div class="flex justify-between items-center pt-6 mt-2">
+<span class="mono text-[10px] tracking-[0.2em] text-neutral-600 uppercase">End of selected index</span>
+<a href="https://github.com/byteduck1337?tab=repositories" target="_blank" class="mono text-[10px] tracking-[0.2em] text-neutral-400 hover:text-white transition-colors uppercase invertible" data-invert>All repositories ↗</a>
+</div>
+</div>
+</section>
+
+<section id="contact" class="relative px-6 md:px-12 py-16 md:py-24 border-t border-[var(--line)] text-center overflow-hidden">
+<div class="glow-orb glow-orb-1" style="top:50%;left:50%;transform:translate(-50%,-50%)"></div>
+<div class="relative z-10">
+<span class="mono text-[10px] tracking-[0.3em] text-neutral-500 uppercase invertible" data-invert>Let's build something</span>
+<a href="mailto:byteduck1337@gmail.com" class="display block mt-6 text-[clamp(28px,6.5vw,84px)] font-medium tracking-[-0.03em] hover:text-neutral-500 transition-colors duration-500 invertible motion-blur" data-invert>
+byteduck1337@gmail.com
+</a>
+<div class="flex justify-center gap-8 mt-10 mono text-[11px] tracking-[0.2em] uppercase text-neutral-500">
+<a href="https://github.com/byteduck1337" target="_blank" class="hover:text-white transition-colors invertible" data-invert>GitHub</a>
+<a href="https://t.me/nazzaxdr" target="_blank" class="hover:text-white transition-colors invertible" data-invert>nazzaxdr</a>
+</div>
+</div>
+</section>
+
+<div id="vaultModal" class="vault" aria-hidden="true">
+<div class="vault-scan"></div>
+<div class="vault-grain"></div>
+<div class="vault-window">
+<div class="vault-corner tl"></div><div class="vault-corner tr"></div>
+<div class="vault-corner bl"></div><div class="vault-corner br"></div>
+<div class="vault-bar">
+<span class="vault-bar-l mono">VAULT.EXE</span>
+<span class="vault-bar-c mono">AES-256-GCM // <span id="vaultLockState">LOCKED</span></span>
+<button id="vaultClose" class="lb-x vault-x" aria-label="close">
+<svg viewBox="0 0 16 16" width="20" height="20" shape-rendering="crispEdges" fill="#fff">
+<rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="11" y="10" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/>
+<rect x="12" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="5" y="9" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/>
+</svg>
+</button>
+</div>
+<div class="vault-stage">
+<div class="vault-lock" aria-hidden="true">
+<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.4">
+<rect x="4" y="11" width="16" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.4" fill="#fff" stroke="none"/>
+</svg>
+</div>
+<p class="vault-prompt">ENTER DECRYPTION KEY</p>
+<form id="vaultForm" class="vault-form">
+<div class="vault-field">
+<span class="vault-key mono">KEY</span>
+<input id="vaultInput" class="vault-input" type="password" placeholder="••••••••••••••••" autocomplete="off" spellcheck="false">
+</div>
+<button id="vaultSubmit" class="vault-btn" type="submit">DECRYPT</button>
+</form>
+<p id="vaultStatus" class="vault-status">STATUS: STANDBY</p>
+<div class="vault-spec mono"></div>
+<div class="vault-player-wrap">
+<div class="player-deck">
+<div id="playerTabs" class="player-tabs">
+<button class="p-tab">AUDIO 01</button><button class="p-tab">AUDIO 02</button>
+<button class="p-tab">AUDIO 03</button><button class="p-tab">AUDIO 04</button>
+<button class="p-tab">AUDIO 05</button><button class="p-tab">AUDIO 06</button>
+<button class="p-tab">AUDIO 07</button>
+</div>
+<div class="player-top">
+<span id="playerIndex" class="player-index mono">-- / LOCKED</span>
+<span id="playerState" class="player-state mono">READY</span>
+</div>
+<div class="player-viz-wrap">
+<canvas id="playerViz" class="player-viz"></canvas>
+<div class="player-viz-scan"></div>
+</div>
+<div class="player-scrub-row">
+<span id="playerCur" class="mono">0:00</span>
+<div id="playerScrub" class="player-scrub">
+<div id="playerBuffer" class="player-buffer"></div>
+<div id="playerFill" class="player-fill"></div>
+<div id="playerThumb" class="player-thumb"></div>
+</div>
+<span id="playerDur" class="mono">0:00</span>
+</div>
+<div class="player-controls">
+<div class="player-btns">
+<button id="pBack" class="p-btn">−10</button>
+<button id="pPlay" class="p-btn p-btn-main">PLAY</button>
+<button id="pFwd" class="p-btn">+10</button>
+</div>
+<div class="player-btns">
+<button id="pLoop" class="p-btn">LOOP</button>
+<div id="playerVolBox" class="player-vol">
+<button id="pVolBtn" class="p-btn p-vol-btn">VOL</button>
+<div id="playerVol" class="player-vol-track">
+<div id="playerVolFill" class="player-vol-fill"></div>
+<div id="playerVolThumb" class="player-vol-thumb"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<audio id="vaultAudio"></audio>
+</div>
+
+<div id="lightbox" class="lb" aria-hidden="true">
+<div class="lb-scan"></div>
+<div class="lb-grain"></div>
+<div class="lb-window">
+<div class="lb-bar">
+<span class="lb-bar-l mono">VIEWER.EXE</span>
+<span id="lbName" class="mono">0000.png</span>
+<button id="lbClose" class="lb-x" aria-label="close">
+<svg viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges" fill="#fff">
+<rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="11" y="10" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/>
+<rect x="12" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="5" y="9" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/>
+</svg>
+</button>
+</div>
+<div class="lb-stage">
+<figure class="lb-fig" id="lbFig">
+<img id="lbImg" src="" alt="">
+<span class="lb-corner tl"></span><span class="lb-corner tr"></span>
+<span class="lb-corner bl"></span><span class="lb-corner br"></span>
+</figure>
+</div>
+</div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
